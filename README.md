@@ -87,7 +87,9 @@ pip install -r requirements.txt
     const OPEN_AI_KEY = "your key";
     ```
 
-5. in the script, control f + erplace to find "pdf_path" "output path" etc and insert your...
+5. in the script, control f + erplace to find "enhanced_path" to change this value to calue of where you want the enhanced picture to go to model where it curenyl says gpt-4o-[some date] to change model
+
+ "output path" etc and insert your...
 
 6. Put your pdfs in the data/pdf folder
 
@@ -95,6 +97,9 @@ pip install -r requirements.txt
 
 <!-- USAGE EXAMPLES -->
 
+## How to change structure!
+the structure is very strictly deifnned and not a one step process, but not too hard eihter, just cover all your bases
+to change the info you want to extract, you have to start with the prompt, then the function/emthod ...
 ## Usage
 
 
